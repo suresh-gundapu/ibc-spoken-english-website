@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 
 // దీన్ని true చేస్తే సైట్ డౌన్ అవుతుంది, false చేస్తే లైవ్ అవుతుంది
-const IS_MAINTENANCE_MODE = true; 
+const IS_MAINTENANCE_MODE = false; 
 
 export function middleware(request: NextRequest) {
   if (IS_MAINTENANCE_MODE) {
